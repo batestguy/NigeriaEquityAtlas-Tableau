@@ -18,9 +18,9 @@ MICS 2021 baseline · 37 admin-1 units · poverty + conflict + climate + 4 surve
 
 **[Open the atlas on Tableau Public →](https://public.tableau.com/app/profile/jerry.bannister/viz/Nigeria-MPI-Equity-Atlas)**
 
-[![Demo video: every click and filter in the atlas](docs/demo/01_cover.jpg)](docs/demo/atlas_demo.mp4)
+[![Demo video: every click and filter in the atlas](docs/demo/01_cover.jpg)](https://cdn.jsdelivr.net/gh/batestguy/NigeriaEquityAtlas-Tableau@master/docs/demo/atlas_demo.mp4)
 
-▶ **[Watch the 2:41 demo](docs/demo/atlas_demo.mp4)**: every click, hover and filter,
+▶ **[Watch the 2:41 demo](https://cdn.jsdelivr.net/gh/batestguy/NigeriaEquityAtlas-Tableau@master/docs/demo/atlas_demo.mp4)**: every click, hover and filter,
 recorded on the live viz. Music: *Motherland* by Sound Sultan.
 
 ### What you can click
